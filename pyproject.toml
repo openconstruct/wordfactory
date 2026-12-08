@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "wordfactory"
+version = "0.1.0"
+description = "Local, resumable synthetic data factory"
+requires-python = ">=3.13"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+[project.optional-dependencies]
+huggingface = ["datasets>=3"]
+tokenize = ["tokenizers>=0.20", "jinja2>=3.1"]
+[project.scripts]
+wordfactory = "wordfactory.cli:main"
+[tool.setuptools.packages.find]
+include = ["wordfactory*"]

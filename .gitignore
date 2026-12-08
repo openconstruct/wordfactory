@@ -1,0 +1,24 @@
+# Secrets: never commit provider keys or env files.
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+
+# Upstream Domicile checkout (separate git repo; only wordfactory/_domicile is shipped).
+/Domicile/
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+
+# Editor and scratch backups
+*.bak
+*.bak-*
+*~
+.*.swp
